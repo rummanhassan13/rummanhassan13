@@ -1,0 +1,49 @@
+name: Refresh live profile SVGs
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # daily, 05:30 Pakistan time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile-svgs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-svgs
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build SVGs from GitHub data
+        run: |
+          node scripts/build-profile.mjs
+          node scripts/work-cards.mjs
+          node scripts/services-connect.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - name: Commit if changed
+        run: |
+          git add Assets/live
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh live profile SVGs [skip ci]"
+          git push

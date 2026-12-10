@@ -1,63 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="Assets/banner-light.svg">
-  <img alt="Rumman Hassan. I build the digital systems behind growing businesses: web apps, ecommerce stores and AI systems." src="Assets/banner-dark.svg" width="100%">
-</picture>
+<p><img alt="Rumman Hassan, product and systems developer in Pakistan. Building AI agents, SaaS and AI-powered digital systems. Open to remote roles." src="Assets/live/banner.svg" width="100%"></p>
 
-I build full-stack web apps, ecommerce stores and AI systems. I use React, TypeScript and Postgres for apps and Shopify for commerce. I founded **Inbox Ecommerce** and **Agentive Labs**, and I've built 25+ stores for 37+ clients across the USA, UAE, Singapore and Pakistan.
+<p><img alt="About Rumman Hassan: role, focus, stack, languages, track record (17+ brands built, $5M revenue) and live GitHub stats." src="Assets/live/about.svg" width="100%"></p>
 
-[Website](https://rummanhassan.cv) · [Case studies](https://rummanhassan.cv/work) · [LinkedIn](https://www.linkedin.com/in/rummanhassan13) · [Email](mailto:connect@rummanhassan.dev) · [Book a call](https://cal.com/rummanbuilds/connect)
+<p><img alt="Selected work: four live projects, two in development." src="Assets/live/work-header.svg" width="100%"></p>
 
-## Selected work
+<p align="center"><a href="https://www.bavexa.tech/"><img alt="Bavexa: open project" src="Assets/live/card-bavexa.svg" width="33%"></a><a href="https://vecho.pk/"><img alt="Vecho: open project" src="Assets/live/card-vecho.svg" width="33%"></a><a href="https://arslantransportadmin.com/"><img alt="TransportFlow: open project" src="Assets/live/card-transport-flow.svg" width="33%"></a></p>
 
-### Arslan Transport &nbsp;·&nbsp; [live](https://arslan-transport-2-0.vercel.app) · private repo
-A multi-tenant operations platform for a transport company, running as a pilot with real data, so the source is private. It covers shipments, automatic invoicing, driver ledgers, company receivables, expenses and reporting.
-- A Postgres function creates each shipment together with its invoice and driver advances in one transaction, so balances and ledgers stay consistent.
-- Data is scoped per organization with Row Level Security. Shipment documents are stored privately in Cloudflare R2 and opened through signed, time-limited links.
-- It has domain unit tests, database tests and Playwright end-to-end smoke tests, plus a demo mode that runs entirely in the browser.
+<p align="center"><a href="https://github.com/rummanhassan13/thaal"><img alt="Thaal: open project" src="Assets/live/card-thaal.svg" width="33%"></a><a href="https://pattay.tech"><img alt="Pattay: open project" src="Assets/live/card-pattay.svg" width="33%"></a><a href="https://solarlink.com.pk/"><img alt="SolarLink: open project" src="Assets/live/card-solarlink.svg" width="33%"></a></p>
 
-`TypeScript` `React` `Supabase` `Postgres` `Edge Functions` `Cloudflare R2` `Vitest` `Playwright`
+<p><img alt="Services as an isometric skyline: AI agents, SaaS products, custom dashboards and e-commerce systems." src="Assets/live/services.svg" width="100%"></p>
 
-### Thaal &nbsp;·&nbsp; [live](https://thaal.lovable.app) · [code](https://github.com/rummanhassan13/thaal)
-QR menus and table ordering for restaurants. Owners build their menu and print a QR code for each table. Guests order from their phone without an account and follow the order status live.
-- Guests never read order tables directly. Server-side functions check a tracking token for each order.
-- Only the service role can write billing and plan fields, so users can't upgrade themselves.
-- The cart, opening hours, scheduling, QR and plan logic all have unit tests.
+<p><img alt="GitHub activity: a snake eats the last 12 months of contributions." src="Assets/live/activity.svg" width="100%"></p>
 
-`TypeScript` `React` `TanStack Start` `Supabase` `Realtime` `Vitest`
+<p><a href="https://cal.com/rummanbuilds/connect"><img alt="Connect: book a 15-minute call at cal.com/rummanbuilds/connect. rummanhassan.dev, connect@rummanhassan.dev. Open to remote roles." src="Assets/live/connect.svg" width="100%"></a></p>
 
-### Blob Gang &nbsp;·&nbsp; [live](https://blobgang.lovable.app) · [code](https://github.com/rummanhassan13/blobgang)
-A multiplayer typing race where players race as jelly-blob characters. It has shareable rooms, a solo mode against a ghost of your previous run, and leaderboards.
-- Results are calculated on the server. Clients can't write their own results or change room state.
-- Input is limited to one character per keystroke, so pasting text doesn't work.
-- Race progress syncs live between players over a Supabase Realtime channel.
-
-`TypeScript` `React` `TanStack Start` `Supabase Realtime` `Postgres` `Vitest`
-
-> Most of my client work is in private repositories. You can read the write-ups at [rummanhassan.cv/work](https://rummanhassan.cv/work).
-
-## Now building
-
-**[AI Systems Lab](https://github.com/rummanhassan13/ai-systems-lab)** is a public workspace for small, reproducible AI experiments covering RAG, function calling, lightweight agents, evaluation and safety. The methodology and report template are published. The experiments are planned on the [project board](https://github.com/users/rummanhassan13/projects/1) and each one goes into the repo only once it has code and a verified write-up.
-
-## Stack
-
-| Area | Tools |
-| :-- | :-- |
-| **Apps** | TypeScript · React · TanStack Start · Vite · Tailwind CSS |
-| **Data & backend** | Supabase · Postgres (RLS, SQL functions) · Edge Functions · Cloudflare R2 |
-| **Quality** | Vitest · Testing Library · Playwright · ESLint |
-| **Commerce** | Shopify · Shopify Plus · Liquid · WooCommerce · WordPress · Klaviyo |
-| **AI & automation** | Claude API · OpenAI API · function calling · RAG · n8n · Make · WhatsApp Business API |
-
-## How I build
-
-- I enforce business rules in the database and on the server, not in the browser.
-- I ship the smallest useful version first, then improve it based on real usage.
-- I test the code that handles money, state and permissions.
-- I use AI tools (Claude Code, Codex, Lovable) to build faster. I own the architecture, the data model and the code review.
-- I document everything so the client's team can run it without me.
-
----
-
-<sub>Lahore, Pakistan · [rummanhassan.cv](https://rummanhassan.cv)</sub>
+<p align="center"><a href="https://rummanhassan.dev">Website</a> · <a href="https://cal.com/rummanbuilds/connect">Book a 15-min call</a> · <a href="https://www.linkedin.com/in/rummanhassan13">LinkedIn</a> · <a href="mailto:connect@rummanhassan.dev">Email</a></p>
