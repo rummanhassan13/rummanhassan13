@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
   <title id="t">Rumman Hassan</title>
-  <desc id="d">I build AI-powered digital systems, SaaS products and AI agents.</desc>
+  <desc id="d">Building AI agents, SaaS and AI-powered digital systems.</desc>
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/>
@@ -29,10 +29,10 @@
   <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.08"/>
 
   <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="64" y="82" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, monospace" font-size="13" letter-spacing="2" fill="#A8FF2A">PRODUCT &amp; SYSTEMS DEVELOPER · LAHORE, PK</text>
+    <text x="64" y="82" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, monospace" font-size="13" letter-spacing="2" fill="#A8FF2A">PRODUCT &amp; SYSTEMS DEVELOPER · PAKISTAN</text>
     <text x="64" y="146" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#F7F8FA">Rumman Hassan</text>
-    <text x="64" y="196" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#C9CED6">I build <tspan fill="url(#accent)">AI-powered digital systems,</tspan></text>
-    <text x="64" y="230" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#C9CED6">SaaS products &amp; AI agents.</text>
+    <text x="64" y="196" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#C9CED6">Building <tspan fill="url(#accent)">AI agents, SaaS</tspan> &amp;</text>
+    <text x="64" y="230" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#C9CED6">AI-powered digital systems.</text>
     <rect x="64" y="258" width="48" height="3" rx="1.5" fill="url(#accent)"/>
     <text x="126" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8A93A0">AI AGENTS · SAAS · AI SYSTEMS</text>
   </g>
