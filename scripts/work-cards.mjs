@@ -13,24 +13,24 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 // status: "live" | "in development". site: domain only, or null until added.
 const PROJECTS = [
-  { slug: "bavexa", status: "live", site: null,
+  { slug: "bavexa", status: "live", site: "bavexa.tech",
     blurb: ["AI voice agents for roofing", "companies in the US and Europe,", "with built-in CRM and automation."],
-    point: "AI calling agent + CRM in one SaaS", tags: ["SaaS", "AI voice agents", "CRM", "Automation"] },
-  { slug: "vecho", status: "in development", site: null,
+    point: "AI calling agent + CRM in one SaaS", tags: ["TypeScript", "React", "Postgres", "Voice AI"] },
+  { slug: "vecho", status: "in development", site: "vecho.pk",
     blurb: ["Shopify alternative for Pakistan:", "open an online store in a few", "clicks, with AI doing the heavy lifting."],
-    point: "Agent-ready e-commerce", tags: ["E-commerce", "AI agents", "AI listings", "UGC video"] },
-  { slug: "transport-flow", status: "live", site: "arslan-transport-2-0.vercel.app",
+    point: "Agent-ready e-commerce", tags: ["TypeScript", "React", "Postgres", "AI agents"] },
+  { slug: "transport-flow", status: "live", site: "arslantransportadmin.com",
     blurb: ["Logistics dashboard for transport", "companies: shipments, payments,", "clients, reports and invoices."],
-    point: "Org-scoped data with Row Level Security", tags: ["TypeScript", "React", "Supabase", "Postgres"] },
-  { slug: "thaal", status: "in development", site: null,
+    point: "Org-scoped data with Row Level Security", tags: ["TypeScript", "React", "Supabase", "Postgres", "Playwright"] },
+  { slug: "thaal", status: "in development", site: "github.com/rummanhassan13/thaal",
     blurb: ["QR menus and table ordering", "for restaurants. Guests order", "without an account."],
-    point: "Token-checked order tracking", tags: ["TanStack Start", "Supabase", "Realtime"] },
-  { slug: "pattay", status: "live", site: null,
+    point: "QR-ordering PWA with RLS", tags: ["React", "TypeScript", "TanStack Start", "Supabase", "PWA"] },
+  { slug: "pattay", status: "live", site: "pattay.tech",
     blurb: ["Plant-care app: snap a photo and", "AI builds a profile for each plant,", "with care reminders."],
-    point: "Photo to plant profile, powered by AI", tags: ["Mobile app", "AI vision", "Reminders"] },
-  { slug: "solarlink", status: "live", site: null,
+    point: "Photo to plant profile, powered by AI", tags: ["TypeScript", "Mobile app", "AI vision"] },
+  { slug: "solarlink", status: "live", site: "solarlink.com.pk",
     blurb: ["Branding and website for a solar", "energy company in Pakistan, built", "for search and conversion."],
-    point: "SEO, AEO and GEO optimized", tags: ["SEO", "AEO", "GEO", "CRO"] },
+    point: "SEO, AEO and GEO optimized", tags: ["HTML", "SEO", "AEO", "GEO"] },
 ];
 
 const W = 1200, cw = 352, ch = 316, gap = 24, x0 = 48, y0 = 92;
