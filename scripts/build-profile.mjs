@@ -4,7 +4,7 @@
 //   GITHUB_TOKEN=... node scripts/build-profile.mjs          # live data
 //   node scripts/build-profile.mjs --mock                    # preview data
 //
-// Output: Assets/live/{banner,about}-{dark,light}.svg
+// Output: Assets/live/banner.svg and Assets/live/about.svg (dark theme only)
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -98,13 +98,6 @@ const THEMES = {
     panel: "#13161B", panelStroke: 0.1,
     // about card
     key: "#A8FF2A", val: "#C9CED6", leader: "#3A404A", head: "#F7F8FA", num: "#5EF2C2", art: "#8FA39A",
-  },
-  light: {
-    bg: "#F7F8FA", dot: "#0E0F12", dotOp: 0.07, glowA: 0.22, glowB: 0.2,
-    accentA: "#059669", accentB: "#0D9488", eyebrow: "#047857", name: "#0E0F12",
-    sub: "#3A4250", tag: "#64748B", border: "#0E0F12", borderOp: 0.1,
-    panel: "#0E0F12", panelStroke: 0,
-    key: "#047857", val: "#3A4250", leader: "#B8BFC9", head: "#0E0F12", num: "#0D9488", art: "#4B5563",
   },
 };
 
@@ -267,6 +260,7 @@ function info(data) {
     ["Role", "Product & Systems Developer"],
     ["Focus", "AI Agents, SaaS, AI-powered Systems"],
     ["Location", "Pakistan (UTC+5)"],
+    ["Status", "Open to remote roles"],
     ["Path", "e-commerce → operations → systems → AI"],
     [],
     ["Languages.Code", "TypeScript, JavaScript, SQL, Liquid"],
@@ -275,9 +269,10 @@ function info(data) {
     ["AI.Automation", "Claude API, OpenAI API, RAG, tool calling, n8n"],
     ["Commerce", "Shopify Plus, Liquid, WooCommerce, Klaviyo"],
     ["Quality", "Vitest, Playwright, Testing Library"],
+    ["Languages.Spoken", "English, Urdu, Arabic (basic)"],
     [],
     ["#", "Proof"],
-    ["Built", "25+ stores for 37+ clients"],
+    ["Track.Record", "17+ brands built | $5M revenue"],
     ["Markets", "USA, UAE, Singapore, Pakistan"],
     ["Founded", "Inbox Ecommerce, Agentive Labs"],
     ["Shipped", "Arslan Transport, Thaal, Blob Gang"],
@@ -381,8 +376,6 @@ function about(t, data) {
 
 const data = await fetchData();
 mkdirSync(OUT, { recursive: true });
-for (const [name, t] of Object.entries(THEMES)) {
-  writeFileSync(join(OUT, `banner-${name}.svg`), banner(t, data));
-  writeFileSync(join(OUT, `about-${name}.svg`), about(t, data));
-}
+writeFileSync(join(OUT, "banner.svg"), banner(THEMES.dark, data));
+writeFileSync(join(OUT, "about.svg"), about(THEMES.dark, data));
 console.log(`Wrote ${OUT} (${data.total} contributions, ${data.repos} repos)`);

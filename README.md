@@ -1,16 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Assets/live/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="Assets/live/banner-light.svg">
-  <img alt="Rumman Hassan, product and systems developer. Building AI agents, SaaS and AI-powered digital systems. A snake eats the last year of GitHub contributions." src="Assets/live/banner-dark.svg" width="100%">
-</picture>
+<img alt="Rumman Hassan, product and systems developer. Building AI agents, SaaS and AI-powered digital systems. A snake eats the last year of GitHub contributions." src="Assets/live/banner.svg" width="100%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Assets/live/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="Assets/live/about-light.svg">
-  <img alt="About Rumman Hassan: product and systems developer in Pakistan. Focus: AI agents, SaaS, AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Built 25+ stores for 37+ clients. Contact: rummanhassan.dev, connect@rummanhassan.dev. Live GitHub stats." src="Assets/live/about-dark.svg" width="100%">
-</picture>
+<img alt="About Rumman Hassan: product and systems developer in Pakistan. Focus: AI agents, SaaS, AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. 17+ brands built, $5M revenue. Open to remote roles. Contact: rummanhassan.dev, connect@rummanhassan.dev. Live GitHub stats." src="Assets/live/about.svg" width="100%">
 
-I build AI-powered digital systems, SaaS products and AI agents. I use React, TypeScript and Postgres for apps, Claude and OpenAI APIs for AI features, and Shopify for commerce. I founded **Inbox Ecommerce** and **Agentive Labs**, and I've built 25+ stores for 37+ clients across the USA, UAE, Singapore and Pakistan.
+I build AI-powered digital systems, SaaS products and AI agents. I use React, TypeScript and Postgres for apps, Claude and OpenAI APIs for AI features, and Shopify for commerce. I founded **Inbox Ecommerce** and **Agentive Labs**, and I've built 17+ brands across the USA, UAE, Singapore and Pakistan, with $5M in revenue.
 
 [Website](https://rummanhassan.dev) · [Case studies](https://rummanhassan.dev/work) · [LinkedIn](https://www.linkedin.com/in/rummanhassan13) · [Email](mailto:connect@rummanhassan.dev) · [Book a call](https://cal.com/rummanbuilds/connect)
 
