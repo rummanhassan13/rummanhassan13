@@ -33,13 +33,13 @@ const PROJECTS = [
     point: "SEO, AEO and GEO optimized", tags: ["HTML", "SEO", "AEO", "GEO"] },
 ];
 
-const W = 1200, cw = 352, ch = 316, gap = 24, x0 = 48, y0 = 92;
+const W = 1104, cw = 352, ch = 316, gap = 24, x0 = 48, y0 = 92;
 const H = y0 + 2 * ch + gap + 40;
 const tag = (x, y, t) => { const w = t.length * 7.6 + 16; return { w, s: `<rect x="${x}" y="${y}" width="${w}" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="${x + 8}" y="${y + 15}" font-family="${MONO}" font-size="11.5" fill="${M}">${esc(t)}</text>` }; };
 const tags = (x, y, list, max) => { let cx = x, cy = y, o = ""; for (const t of list) { const g = tag(cx, cy, t); if (cx + g.w > x + max) { cx = x; cy += 28; } o += tag(cx, cy, t).s; cx += g.w + 8; } return o; };
 
-const cards = PROJECTS.map((p, i) => {
-  const x = x0 + (i % 3) * (cw + gap), y = y0 + Math.floor(i / 3) * (ch + gap);
+const cardSvg = (p) => {
+  const x = 0, y = 0;
   const live = p.status === "live", col = live ? A : AMBER;
   const link = p.site
     ? `<text x="20" y="202" fill="#6B7380">→ <tspan fill="#4493f8">${esc(p.site)}</tspan></text>`
@@ -58,22 +58,23 @@ ${link}
 <text x="20" y="228" fill="${A}">${esc(p.point)}</text></g>
 ${tags(20, 248, p.tags, cw - 40)}
 </g>`;
-}).join("\n");
+};
 
-writeFileSync(join(OUT, "work.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="wt wd">
-<title id="wt">Selected work</title>
-<desc id="wd">Six projects: ${PROJECTS.map((p) => p.slug).join(", ")}.</desc>
-<defs>
-<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/></pattern>
-<radialGradient id="gA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) scale(520 300)"><stop offset="0" stop-color="${A}" stop-opacity="0.12"/><stop offset="1" stop-color="${A}" stop-opacity="0"/></radialGradient>
-<radialGradient id="gB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(${W - 100} ${H}) scale(480 260)"><stop offset="0" stop-color="${M}" stop-opacity="0.1"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
-<clipPath id="fr"><rect width="${W}" height="${H}" rx="16"/></clipPath>
-</defs>
-<g clip-path="url(#fr)"><rect width="${W}" height="${H}" fill="#0E0F12"/><rect width="${W}" height="${H}" fill="url(#dots)"/><rect width="${W}" height="${H}" fill="url(#gA)"/><rect width="${W}" height="${H}" fill="url(#gB)"/></g>
-<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.08"/>
-<text x="48" y="56" font-family="${SANS}" font-size="24" font-weight="800" letter-spacing="-0.5" fill="#F7F8FA">Selected work</text>
-<text x="${W - 48}" y="56" text-anchor="end" font-family="${MONO}" font-size="12" fill="#6B7380">${PROJECTS.filter((p) => p.status === "live").length} live · ${PROJECTS.filter((p) => p.status !== "live").length} in development</text>
-${cards}
+const defs = (id) => `<defs><pattern id="dots${id}" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/></pattern></defs>`;
+// One standalone SVG per card, so each can be wrapped in its own link in the README.
+for (const p of PROJECTS) {
+  writeFileSync(join(OUT, `card-${p.slug}.svg`), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${cw} ${ch}" width="${cw}" height="${ch}" role="img" aria-labelledby="t d">
+<title id="t">${esc(p.slug)}</title>
+<desc id="d">${esc(p.blurb.join(" "))} Status: ${p.status}.${p.site ? " " + esc(p.site) : ""}</desc>
+${cardSvg(p)}
 </svg>
 `);
-console.log("wrote work.svg");
+}
+writeFileSync(join(OUT, "work-header.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} 96" width="${W}" height="96" role="img" aria-labelledby="wt">
+<title id="wt">Selected work: ${PROJECTS.filter((p) => p.status === "live").length} live, ${PROJECTS.filter((p) => p.status !== "live").length} in development</title>
+<text x="0" y="52" font-family="${MONO}" font-size="22" font-weight="700" fill="#F7F8FA"><tspan fill="${A}">~/</tspan>work</text>
+<rect x="0" y="64" width="110" height="2" rx="1" fill="${A}"/><rect x="0" y="65" width="${W}" height="1" fill="#F7F8FA" opacity="0.08"/>
+<text x="${W}" y="52" text-anchor="end" font-family="${MONO}" font-size="12" fill="#6B7380">${PROJECTS.filter((p) => p.status === "live").length} live · ${PROJECTS.filter((p) => p.status !== "live").length} in development · click a card</text>
+</svg>
+`);
+console.log("wrote card svgs + header");

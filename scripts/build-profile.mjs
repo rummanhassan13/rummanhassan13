@@ -212,12 +212,10 @@ function snakeGrid({ weeks }, x0, y0, width) {
 
 function banner(t, data) {
   const W = 1200, H = 320;
-  const P = { x: 560, y: 40, w: 592, h: 240 };
-  const grid = snakeGrid(data, 20, 88, P.w - 40);
-  const statY = 88 + grid.height + 30;
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
+  const TAGS = [["typescript", 20, 0], ["react", 132, 0], ["postgres", 224, 0], ["vite", 340, 0], ["supabase", 20, 1], ["openai", 132, 1], ["claude-api", 224, 1], ["n8n", 340, 1]];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
   <title id="t">Rumman Hassan</title>
-  <desc id="d">Building AI agents, SaaS and AI-powered digital systems. A snake eats the last year of GitHub contributions (${fmt(data.total)}).</desc>${frame(t, W, H)}
+  <desc id="d">Product and systems developer in Pakistan. Building AI agents, SaaS and AI-powered digital systems. Open to remote roles. Book a 15-minute call at cal.com/rummanbuilds/connect.</desc>${frame(t, W, H)}
 
   <g font-family="${SANS}">
     <text x="64" y="82" font-family="${MONO}" font-size="13" letter-spacing="2" fill="${t.eyebrow}">PRODUCT &amp; SYSTEMS DEVELOPER · PAKISTAN</text>
@@ -228,21 +226,44 @@ function banner(t, data) {
     <text x="126" y="263" font-family="${MONO}" font-size="13" letter-spacing="1.5" fill="${t.tag}">AI AGENTS · SAAS · AI SYSTEMS</text>
   </g>
 
-  <g transform="translate(${P.x} ${P.y})">
-    <rect width="${P.w}" height="${P.h}" rx="12" fill="${t.panel}" stroke="#F7F8FA" stroke-opacity="${t.panelStroke}"/>
-    <path d="M0 12a12 12 0 0 1 12-12h${P.w - 24}a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+  <g transform="translate(688 24)">
+    <rect width="456" height="272" rx="12" fill="${t.panel}" stroke="#F7F8FA" stroke-opacity="${t.panelStroke}"/>
+    <path d="M0 12a12 12 0 0 1 12-12h432a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
     <circle cx="20" cy="18" r="5" fill="#3A404A"/><circle cx="38" cy="18" r="5" fill="#3A404A"/><circle cx="56" cy="18" r="5" fill="#3A404A"/>
-    <text x="${P.w / 2}" y="22" text-anchor="middle" font-family="${MONO}" font-size="12" fill="#6B7380">~/rummanhassan13/contributions</text>
-    <g font-family="${MONO}" font-size="14">
-      <text x="20" y="68"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> snake --eat ./last-12-months</tspan></text>
-      ${grid.svg}
-      <text x="20" y="${r1(statY)}" fill="#9AA3AF"><tspan fill="#5EF2C2">${fmt(data.total)}</tspan> contributions in the last year</text>
-      <text x="20" y="${r1(statY + 28)}"><tspan fill="#A8FF2A">$</tspan></text>
-      <rect x="34" y="${r1(statY + 16)}" width="9" height="16" fill="#A8FF2A">
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
-      </rect>
+    <text x="228" y="22" text-anchor="middle" font-family="${MONO}" font-size="12" fill="#6B7380">~/rummanhassan13</text>
+    <g font-family="${MONO}" font-size="14.5">
+      <text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> whoami</tspan></text>
+      <text x="20" y="86" fill="#9AA3AF">builds AI agents, SaaS &amp; AI systems</text>
+      <text x="20" y="116"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat stack.txt</tspan></text>
+      <g fill="#5EF2C2">${TAGS.map(([n, x, r]) => `<text x="${x}" y="${138 + r * 22}">${n}</text>`).join("")}</g>
+      <text x="20" y="192"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> status</tspan></text>
+      <circle cx="26" cy="209" r="4.5" fill="#A8FF2A"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="40" y="214" fill="#C9CED6">open to remote roles</text>
+      <circle cx="26" cy="233" r="4.5" fill="#5EF2C2"/>
+      <text x="40" y="238" fill="#C9CED6">15-min intro calls <tspan fill="#6B7380">· cal.com/rummanbuilds</tspan></text>
+      <text x="20" y="262"><tspan fill="#A8FF2A">$</tspan></text>
+      <rect x="34" y="250" width="9" height="16" fill="#A8FF2A"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
     </g>
   </g>
+</svg>
+`;
+}
+
+// ---------------------------------------------------------------- activity (snake) section
+
+function activity(t, data) {
+  const W = 1200, H = 330;
+  const grid = snakeGrid(data, 48, 118, W - 96);
+  const y = 118 + grid.height + 40;
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="at ad">
+  <title id="at">GitHub activity</title>
+  <desc id="ad">A snake eats the last year of GitHub contributions: ${fmt(data.total)} contributions.</desc>${frame(t, W, H)}
+  <text x="48" y="58" font-family="${MONO}" font-size="22" font-weight="700" fill="${t.head}"><tspan fill="${t.eyebrow}">~/</tspan>activity</text>
+  <rect x="48" y="70" width="110" height="2" rx="1" fill="${t.eyebrow}"/><rect x="48" y="71" width="${W - 96}" height="1" fill="${t.head}" opacity="0.08"/>
+  <text x="${W - 48}" y="58" text-anchor="end" font-family="${MONO}" font-size="12" fill="${t.tag}">// last 12 months</text>
+  <text x="48" y="100" font-family="${MONO}" font-size="14"><tspan fill="${t.eyebrow}">$</tspan><tspan fill="#9AA3AF"> snake --eat ./contributions</tspan></text>
+  <g font-family="${MONO}" font-size="14">${grid.svg}</g>
+  <text x="48" y="${r1(y)}" font-family="${MONO}" font-size="14" fill="#9AA3AF"><tspan fill="${t.num}">${fmt(data.total)}</tspan> contributions · <tspan fill="${t.num}">${fmt(data.commits)}</tspan> commits · updated <tspan fill="${t.num}">${esc(data.updated)}</tspan></text>
 </svg>
 `;
 }
@@ -270,18 +291,7 @@ function info(data) {
     ["Commerce", "Shopify Plus, Liquid, WooCommerce, Klaviyo"],
     ["Quality", "Vitest, Playwright, Testing Library"],
     ["Languages.Spoken", "English, Urdu, Arabic (basic)"],
-    [],
-    ["#", "Proof"],
     ["Track.Record", "17+ brands built | $5M revenue"],
-    ["Markets", "USA, UAE, Singapore, Pakistan"],
-    ["Founded", "Inbox Ecommerce, Agentive Labs"],
-    ["Live", "Bavexa, TransportFlow, Pattay, SolarLink"],
-    [],
-    ["#", "Contact"],
-    ["Website", "rummanhassan.dev"],
-    ["Email", "connect@rummanhassan.dev"],
-    ["LinkedIn", "in/rummanhassan13"],
-    ["Book.Call", "cal.com/rummanbuilds/connect"],
     [],
     ["#", "GitHub Stats"],
     stats1,
@@ -346,9 +356,9 @@ function about(t, data) {
   const W = 1200;
   const art = asciiArt();
   const lines = info(data);
-  const lh = 21, top = 56, infoX = 540, infoW = W - infoX - 48;
-  const H = Math.max(top + lines.length * lh + 30, 48 + art.length * 14 + 48);
-  const artLh = 14, artW = 440, artX = 48;
+  const lh = 23, top = 56, infoX = 540, infoW = W - infoX - 48;
+  const H = Math.max(top + lines.length * lh + 30, 48 + art.length * 12 + 48);
+  const artLh = 12, artW = 440, artX = 48;
   const artTop = Math.round((H - art.length * artLh) / 2) + 10;
 
   const artSvg = art.map((l, i) =>
@@ -361,7 +371,7 @@ function about(t, data) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="at ad">
   <title id="at">About Rumman Hassan</title>
   <desc id="ad">Product and systems developer in Pakistan building AI agents, SaaS and AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Contact: rummanhassan.dev, connect@rummanhassan.dev. GitHub: ${data.repos} public repos, ${fmt(data.total)} contributions in the last year.</desc>${frame(t, W, H)}
-  <g font-family="${MONO}" font-size="11" fill="${t.art}">
+  <g font-family="${MONO}" font-size="10.5" fill="${t.art}">
     ${artSvg}
   </g>
   <g font-family="${MONO}" font-size="14">
@@ -378,4 +388,5 @@ const data = await fetchData();
 mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, "banner.svg"), banner(THEMES.dark, data));
 writeFileSync(join(OUT, "about.svg"), about(THEMES.dark, data));
+writeFileSync(join(OUT, "activity.svg"), activity(THEMES.dark, data));
 console.log(`Wrote ${OUT} (${data.total} contributions, ${data.repos} repos)`);
