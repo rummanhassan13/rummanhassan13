@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 788" width="1200" height="788" role="img" aria-labelledby="wt wd">
+<title id="wt">Selected work</title>
+<desc id="wd">Six projects: bavexa, vecho, transport-flow, thaal, pattay, solarlink.</desc>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/></pattern>
+<radialGradient id="gA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) scale(520 300)"><stop offset="0" stop-color="#A8FF2A" stop-opacity="0.12"/><stop offset="1" stop-color="#A8FF2A" stop-opacity="0"/></radialGradient>
+<radialGradient id="gB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 788) scale(480 260)"><stop offset="0" stop-color="#5EF2C2" stop-opacity="0.1"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/></radialGradient>
+<clipPath id="fr"><rect width="1200" height="788" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#fr)"><rect width="1200" height="788" fill="#0E0F12"/><rect width="1200" height="788" fill="url(#dots)"/><rect width="1200" height="788" fill="url(#gA)"/><rect width="1200" height="788" fill="url(#gB)"/></g>
+<rect x="0.5" y="0.5" width="1199" height="787" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.08"/>
+<text x="48" y="56" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5" fill="#F7F8FA">Selected work</text>
+<text x="1152" y="56" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6B7380">4 live · 2 in development</text>
+<g transform="translate(48 92)">
+<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
+<text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/bavexa</text>
+<g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+<text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat bavexa/README</tspan></text>
+<text x="20" y="90" fill="#9AA3AF">AI voice agents for roofing</text><text x="20" y="110" fill="#9AA3AF">companies in the US and Europe,</text><text x="20" y="130" fill="#9AA3AF">with built-in CRM and automation.</text>
+<circle cx="26" cy="172" r="4.5" fill="#A8FF2A"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="40" y="176" fill="#A8FF2A">live</text>
+<text x="20" y="202" fill="#4B5260">→ website link to be added</text>
+<text x="20" y="228" fill="#A8FF2A">AI calling agent + CRM in one SaaS</text></g>
+<rect x="20" y="248" width="46.4" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">SaaS</text><rect x="74.4" y="248" width="130" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="82.4" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">AI voice agents</text><rect x="212.4" y="248" width="38.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="220.4" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">CRM</text><rect x="20" y="276" width="92" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="291" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Automation</text>
+</g>
+<g transform="translate(424 92)">
+<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
+<text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/vecho</text>
+<g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+<text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat vecho/README</tspan></text>
+<text x="20" y="90" fill="#9AA3AF">Shopify alternative for Pakistan:</text><text x="20" y="110" fill="#9AA3AF">open an online store in a few</text><text x="20" y="130" fill="#9AA3AF">clicks, with AI doing the heavy lifting.</text>
+<circle cx="26" cy="172" r="4.5" fill="#E3B341"></circle>
+<text x="40" y="176" fill="#E3B341">in development</text>
+<text x="20" y="202" fill="#4B5260">→ website link to be added</text>
+<text x="20" y="228" fill="#A8FF2A">Agent-ready e-commerce</text></g>
+<rect x="20" y="248" width="92" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">E-commerce</text><rect x="120" y="248" width="84.39999999999999" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="128" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">AI agents</text><rect x="212.39999999999998" y="248" width="99.6" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="220.39999999999998" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">AI listings</text><rect x="20" y="276" width="84.39999999999999" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="291" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">UGC video</text>
+</g>
+<g transform="translate(800 92)">
+<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
+<text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/transport-flow</text>
+<g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+<text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat transport-flow/README</tspan></text>
+<text x="20" y="90" fill="#9AA3AF">Logistics dashboard for transport</text><text x="20" y="110" fill="#9AA3AF">companies: shipments, payments,</text><text x="20" y="130" fill="#9AA3AF">clients, reports and invoices.</text>
+<circle cx="26" cy="172" r="4.5" fill="#A8FF2A"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="40" y="176" fill="#A8FF2A">live</text>
+<text x="20" y="202" fill="#6B7380">→ <tspan fill="#4493f8">arslan-transport-2-0.vercel.app</tspan></text>
+<text x="20" y="228" fill="#A8FF2A">Org-scoped data with Row Level Security</text></g>
+<rect x="20" y="248" width="92" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">TypeScript</text><rect x="120" y="248" width="54" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="128" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">React</text><rect x="182" y="248" width="76.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="190" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Supabase</text><rect x="20" y="276" width="76.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="291" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Postgres</text>
+</g>
+<g transform="translate(48 432)">
+<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
+<text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/thaal</text>
+<g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+<text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat thaal/README</tspan></text>
+<text x="20" y="90" fill="#9AA3AF">QR menus and table ordering</text><text x="20" y="110" fill="#9AA3AF">for restaurants. Guests order</text><text x="20" y="130" fill="#9AA3AF">without an account.</text>
+<circle cx="26" cy="172" r="4.5" fill="#E3B341"></circle>
+<text x="40" y="176" fill="#E3B341">in development</text>
+<text x="20" y="202" fill="#4B5260">→ website link to be added</text>
+<text x="20" y="228" fill="#A8FF2A">Token-checked order tracking</text></g>
+<rect x="20" y="248" width="122.39999999999999" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">TanStack Start</text><rect x="150.39999999999998" y="248" width="76.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="158.39999999999998" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Supabase</text><rect x="235.2" y="248" width="76.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="243.2" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Realtime</text>
+</g>
+<g transform="translate(424 432)">
+<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
+<text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/pattay</text>
+<g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+<text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat pattay/README</tspan></text>
+<text x="20" y="90" fill="#9AA3AF">Plant-care app: snap a photo and</text><text x="20" y="110" fill="#9AA3AF">AI builds a profile for each plant,</text><text x="20" y="130" fill="#9AA3AF">with care reminders.</text>
+<circle cx="26" cy="172" r="4.5" fill="#A8FF2A"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="40" y="176" fill="#A8FF2A">live</text>
+<text x="20" y="202" fill="#4B5260">→ website link to be added</text>
+<text x="20" y="228" fill="#A8FF2A">Photo to plant profile, powered by AI</text></g>
+<rect x="20" y="248" width="92" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Mobile app</text><rect x="120" y="248" width="84.39999999999999" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="128" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">AI vision</text><rect x="212.39999999999998" y="248" width="84.39999999999999" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="220.39999999999998" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">Reminders</text>
+</g>
+<g transform="translate(800 432)">
+<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
+<text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/solarlink</text>
+<g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+<text x="20" y="64"><tspan fill="#A8FF2A">$</tspan><tspan fill="#F7F8FA"> cat solarlink/README</tspan></text>
+<text x="20" y="90" fill="#9AA3AF">Branding and website for a solar</text><text x="20" y="110" fill="#9AA3AF">energy company in Pakistan, built</text><text x="20" y="130" fill="#9AA3AF">for search and conversion.</text>
+<circle cx="26" cy="172" r="4.5" fill="#A8FF2A"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="40" y="176" fill="#A8FF2A">live</text>
+<text x="20" y="202" fill="#4B5260">→ website link to be added</text>
+<text x="20" y="228" fill="#A8FF2A">SEO, AEO and GEO optimized</text></g>
+<rect x="20" y="248" width="38.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="28" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">SEO</text><rect x="66.8" y="248" width="38.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="74.8" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">AEO</text><rect x="113.6" y="248" width="38.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="121.6" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">GEO</text><rect x="160.39999999999998" y="248" width="38.8" height="22" rx="6" fill="#1C2128" stroke="#F7F8FA" stroke-opacity="0.08"/><text x="168.39999999999998" y="263" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#5EF2C2">CRO</text>
+</g>
+</svg>
