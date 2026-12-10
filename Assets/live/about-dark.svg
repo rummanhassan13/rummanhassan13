@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 674" width="1200" height="674" role="img" aria-labelledby="at ad">
+  <title id="at">About Rumman Hassan</title>
+  <desc id="ad">Product and systems developer in Pakistan building AI agents, SaaS and AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Contact: rummanhassan.dev, connect@rummanhassan.dev. GitHub: 12 public repos, 798 contributions in the last year.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/>
+    </pattern>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) scale(520 300)">
+      <stop offset="0" stop-color="#A8FF2A" stop-opacity="0.14"/><stop offset="1" stop-color="#A8FF2A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 654) scale(480 260)">
+      <stop offset="0" stop-color="#5EF2C2" stop-opacity="0.12"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A8FF2A"/><stop offset="1" stop-color="#5EF2C2"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="674" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="674" fill="#0E0F12"/>
+    <rect width="1200" height="674" fill="url(#dots)"/>
+    <rect width="1200" height="674" fill="url(#glowA)"/>
+    <rect width="1200" height="674" fill="url(#glowB)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="673" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.08"/>
+  <g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8FA39A">
+    <text x="48" y="81" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                              %#**###%%%%                             </text>
+    <text x="48" y="95" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                          %+-::::::..:::-=+*%                         </text>
+    <text x="48" y="109" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                        #=::::::::::::::::-=+%                        </text>
+    <text x="48" y="123" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      #-:.:::::....:::::::::::::=#%                   </text>
+    <text x="48" y="137" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                    *=:...:::...:::::::::....:::::-+                  </text>
+    <text x="48" y="151" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   *-::.....::::..::::........:::::-=                 </text>
+    <text x="48" y="165" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  =:.........:.:...............::..:--                </text>
+    <text x="48" y="179" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 +-:.........:.....::--::---:......::-*               </text>
+    <text x="48" y="193" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                %=::..........:..-+*+++*###**+-....:::*               </text>
+    <text x="48" y="207" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                %:..............-+###########*+-...:::#               </text>
+    <text x="48" y="221" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                *-:........:::-+*#############*=:....:+               </text>
+    <text x="48" y="235" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                +:........-+*#*#####%###%%####**-...:=                </text>
+    <text x="48" y="249" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                -:--:....=*****#**+*#%%%%%%%%###*-..:#                </text>
+    <text x="48" y="263" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                ++**+:..:+****+++==-=+####*+==+**:..:%                </text>
+    <text x="48" y="277" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                %+##+=:.-****+==:-+=-=*#*=---=+*+..:*                 </text>
+    <text x="48" y="291" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 =#***=.+*****++====++*#*==-===*+:=#                  </text>
+    <text x="48" y="305" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 #=***+-****#######**####**++***++#                   </text>
+    <text x="48" y="319" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 %-+##+=+*#####%##***#%%########+%                    </text>
+    <text x="48" y="333" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  *..-=-+***####******#%#####%%*#                     </text>
+    <text x="48" y="347" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  %-.-=-=**####*+++=-====**####+                      </text>
+    <text x="48" y="361" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   *:++:-+***#*---=++**++=-*##*%                      </text>
+    <text x="48" y="375" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     #*-:--=+**###*******++*#*+                       </text>
+    <text x="48" y="389" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   +=**=:.:---=*##*+==+*#*+===                        </text>
+    <text x="48" y="403" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  +:+**+-:....-=**##*****=::=%                        </text>
+    <text x="48" y="417" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">              #+--::-+**=-......:-=++*+=::.-#                         </text>
+    <text x="48" y="431" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         %#+--:.::::::+**=-.........:::...:*                          </text>
+    <text x="48" y="445" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     %*=-::::::..::::::-++=:.............:=%                          </text>
+    <text x="48" y="459" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  #+=-::::::::::.:::::::::--:.............:-*                         </text>
+    <text x="48" y="473" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">=--:::::::::::::..::::::::...:::......::.....:-+*                     </text>
+    <text x="48" y="487" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-::::::::::::::::.::::.:::::...:--:::::.:...::..:::-=#                </text>
+    <text x="48" y="501" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::::::::::::::::::::::::.:::::::=+++=:.::....::...:::::-=#            </text>
+    <text x="48" y="515" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:::::::::::::::::::::::::....:.:=+*+-::::..::.::...::::::::=%         </text>
+    <text x="48" y="529" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:::::::::::::::::::::::::::::.::::--:::.:.::::::::..:::::::::=        </text>
+    <text x="48" y="543" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:::::..::::::::::::::::::::::::::::::::::.:::::::::..:::::::::-+      </text>
+    <text x="48" y="557" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::::::.:::::::::::::::::::::::::::.::::::::::::::::::.::::::::::=     </text>
+    <text x="48" y="571" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::::::..::::::::::::::::::::::::::.::::::::::::::::::::::::::::::*    </text>
+    <text x="48" y="585" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:::.:::.:::::.::::::::::::::::::::.:::::::::::::::::::::::::::::.:*   </text>
+    <text x="48" y="599" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::::.::.::::::::::::::::::::::::::.:::::::::::::::::::::::::::.:.::+  </text>
+  </g>
+  <g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14">
+    <text x="540" y="56" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#A8FF2A" font-weight="700">rumman@hassan</tspan><tspan fill="#3A404A"> ————————————————————————————————————————————————————————————</tspan></text>
+    <text x="540" y="77" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Role:</tspan><tspan fill="#3A404A"> ...................................... </tspan><tspan fill="#C9CED6">Product &amp; Systems Developer</tspan></text>
+    <text x="540" y="98" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Focus:</tspan><tspan fill="#3A404A"> ............................. </tspan><tspan fill="#C9CED6">AI Agents, SaaS, AI-powered Systems</tspan></text>
+    <text x="540" y="119" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Location:</tspan><tspan fill="#3A404A"> ............................................. </tspan><tspan fill="#C9CED6">Pakistan (UTC+5)</tspan></text>
+    <text x="540" y="140" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Path:</tspan><tspan fill="#3A404A"> ........................... </tspan><tspan fill="#C9CED6">e-commerce → operations → systems → AI</tspan></text>
+    <text x="540" y="182" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Languages.Code:</tspan><tspan fill="#3A404A"> .................... </tspan><tspan fill="#C9CED6">TypeScript, JavaScript, SQL, Liquid</tspan></text>
+    <text x="540" y="203" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Frontend:</tspan><tspan fill="#3A404A"> .................... </tspan><tspan fill="#C9CED6">React, TanStack Start, Vite, Tailwind CSS</tspan></text>
+    <text x="540" y="224" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Backend.Data:</tspan><tspan fill="#3A404A"> ............. </tspan><tspan fill="#C9CED6">Supabase, Postgres (RLS), Edge Functions, R2</tspan></text>
+    <text x="540" y="245" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">AI.Automation:</tspan><tspan fill="#3A404A"> .......... </tspan><tspan fill="#C9CED6">Claude API, OpenAI API, RAG, tool calling, n8n</tspan></text>
+    <text x="540" y="266" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Commerce:</tspan><tspan fill="#3A404A"> ................... </tspan><tspan fill="#C9CED6">Shopify Plus, Liquid, WooCommerce, Klaviyo</tspan></text>
+    <text x="540" y="287" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Quality:</tspan><tspan fill="#3A404A"> ........................... </tspan><tspan fill="#C9CED6">Vitest, Playwright, Testing Library</tspan></text>
+    <text x="540" y="329" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#F7F8FA" font-weight="700">- Proof</tspan><tspan fill="#3A404A"> ——————————————————————————————————————————————————————————————————</tspan></text>
+    <text x="540" y="350" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Built:</tspan><tspan fill="#3A404A"> ...................................... </tspan><tspan fill="#C9CED6">25+ stores for 37+ clients</tspan></text>
+    <text x="540" y="371" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Markets:</tspan><tspan fill="#3A404A"> ................................. </tspan><tspan fill="#C9CED6">USA, UAE, Singapore, Pakistan</tspan></text>
+    <text x="540" y="392" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Founded:</tspan><tspan fill="#3A404A"> ................................ </tspan><tspan fill="#C9CED6">Inbox Ecommerce, Agentive Labs</tspan></text>
+    <text x="540" y="413" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Shipped:</tspan><tspan fill="#3A404A"> ............................ </tspan><tspan fill="#C9CED6">Arslan Transport, Thaal, Blob Gang</tspan></text>
+    <text x="540" y="455" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#F7F8FA" font-weight="700">- Contact</tspan><tspan fill="#3A404A"> ————————————————————————————————————————————————————————————————</tspan></text>
+    <text x="540" y="476" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Website:</tspan><tspan fill="#3A404A"> .............................................. </tspan><tspan fill="#C9CED6">rummanhassan.dev</tspan></text>
+    <text x="540" y="497" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Email:</tspan><tspan fill="#3A404A"> ........................................ </tspan><tspan fill="#C9CED6">connect@rummanhassan.dev</tspan></text>
+    <text x="540" y="518" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">LinkedIn:</tspan><tspan fill="#3A404A"> ............................................ </tspan><tspan fill="#C9CED6">in/rummanhassan13</tspan></text>
+    <text x="540" y="539" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Book.Call:</tspan><tspan fill="#3A404A"> ................................ </tspan><tspan fill="#C9CED6">cal.com/rummanbuilds/connect</tspan></text>
+    <text x="540" y="581" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#F7F8FA" font-weight="700">- GitHub Stats</tspan><tspan fill="#3A404A"> ———————————————————————————————————————————————————————————</tspan></text>
+    <text x="540" y="602" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Repos:</tspan><tspan fill="#3A404A"> ........... </tspan><tspan fill="#5EF2C2">12</tspan><tspan fill="#3A404A"> | </tspan><tspan fill="#A8FF2A">Stars:</tspan><tspan fill="#3A404A"> ........... </tspan><tspan fill="#5EF2C2">9</tspan><tspan fill="#3A404A"> | </tspan><tspan fill="#A8FF2A">Followers:</tspan><tspan fill="#3A404A"> ............. </tspan><tspan fill="#5EF2C2">14</tspan></text>
+    <text x="540" y="623" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3A404A">. </tspan><tspan fill="#A8FF2A">Commits (1y):</tspan><tspan fill="#3A404A"> ............. </tspan><tspan fill="#5EF2C2">640</tspan><tspan fill="#3A404A"> | </tspan><tspan fill="#A8FF2A">Contributions (1y):</tspan><tspan fill="#3A404A"> ............... </tspan><tspan fill="#5EF2C2">798</tspan></text>
+  </g>
+  <text x="1152" y="656" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#3A404A">synced preview</text>
+</svg>

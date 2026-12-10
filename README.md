@@ -1,7 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="Assets/banner-light.svg">
-  <img alt="Rumman Hassan, product and systems developer. Building AI agents, SaaS and AI-powered digital systems." src="Assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/live/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/live/banner-light.svg">
+  <img alt="Rumman Hassan, product and systems developer. Building AI agents, SaaS and AI-powered digital systems. A snake eats the last year of GitHub contributions." src="Assets/live/banner-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Assets/live/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Assets/live/about-light.svg">
+  <img alt="About Rumman Hassan: product and systems developer in Pakistan. Focus: AI agents, SaaS, AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Built 25+ stores for 37+ clients. Contact: rummanhassan.dev, connect@rummanhassan.dev. Live GitHub stats." src="Assets/live/about-dark.svg" width="100%">
 </picture>
 
 I build AI-powered digital systems, SaaS products and AI agents. I use React, TypeScript and Postgres for apps, Claude and OpenAI APIs for AI features, and Shopify for commerce. I founded **Inbox Ecommerce** and **Agentive Labs**, and I've built 25+ stores for 37+ clients across the USA, UAE, Singapore and Pakistan.
