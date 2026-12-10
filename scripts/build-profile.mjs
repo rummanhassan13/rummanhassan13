@@ -275,7 +275,7 @@ function info(data) {
     ["Track.Record", "17+ brands built | $5M revenue"],
     ["Markets", "USA, UAE, Singapore, Pakistan"],
     ["Founded", "Inbox Ecommerce, Agentive Labs"],
-    ["Shipped", "Arslan Transport, Thaal, Blob Gang"],
+    ["Live", "Bavexa, TransportFlow, Pattay, SolarLink"],
     [],
     ["#", "Contact"],
     ["Website", "rummanhassan.dev"],
