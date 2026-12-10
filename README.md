@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="Assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="Assets/banner-light.svg">
-  <img alt="Rumman Hassan. I build the digital systems behind growing businesses: web apps, ecommerce stores and AI systems." src="Assets/banner-dark.svg" width="100%">
+  <img alt="Rumman Hassan, product and systems developer. I build AI-powered digital systems, SaaS products and AI agents." src="Assets/banner-dark.svg" width="100%">
 </picture>
 
-I build full-stack web apps, ecommerce stores and AI systems. I use React, TypeScript and Postgres for apps and Shopify for commerce. I founded **Inbox Ecommerce** and **Agentive Labs**, and I've built 25+ stores for 37+ clients across the USA, UAE, Singapore and Pakistan.
+I build AI-powered digital systems, SaaS products and AI agents. I use React, TypeScript and Postgres for apps, Claude and OpenAI APIs for AI features, and Shopify for commerce. I founded **Inbox Ecommerce** and **Agentive Labs**, and I've built 25+ stores for 37+ clients across the USA, UAE, Singapore and Pakistan.
 
 [Website](https://rummanhassan.cv) · [Case studies](https://rummanhassan.cv/work) · [LinkedIn](https://www.linkedin.com/in/rummanhassan13) · [Email](mailto:connect@rummanhassan.dev) · [Book a call](https://cal.com/rummanbuilds/connect)
 
