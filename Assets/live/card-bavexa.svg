@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 316" width="352" height="316" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 372 336" width="372" height="336" role="img" aria-labelledby="t d">
+<defs><linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14181E"/><stop offset="1" stop-color="#0E1014"/></linearGradient><linearGradient id="cedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A8FF2A" stop-opacity="0"/><stop offset="0.3" stop-color="#A8FF2A" stop-opacity="0.5"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/></linearGradient></defs>
 <title id="t">bavexa</title>
 <desc id="d">AI voice agents for roofing companies in the US and Europe, with built-in CRM and automation. Status: live. bavexa.tech</desc>
 <g transform="translate(0 0)">
-<rect width="352" height="316" rx="12" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.1"/>
-<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#191D23"/>
+<rect width="352" height="316" rx="12" fill="url(#cbg)" stroke="#F7F8FA" stroke-opacity="0.12"/>
+<path d="M0 12a12 12 0 0 1 12-12h328a12 12 0 0 1 12 12v24H0z" fill="#1A1F26"/><rect x="16" y="0" width="320" height="1.2" fill="url(#cedge)"/>
 <circle cx="18" cy="18" r="4.5" fill="#3A404A"/><circle cx="34" cy="18" r="4.5" fill="#3A404A"/><circle cx="50" cy="18" r="4.5" fill="#3A404A"/>
 <text x="176" y="22" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="11" fill="#6B7380">~/work/bavexa</text>
 <g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">

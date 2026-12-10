@@ -2,27 +2,20 @@
   <title id="at">About Rumman Hassan</title>
   <desc id="ad">Product and systems developer in Pakistan building AI agents, SaaS and AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Contact: rummanhassan.dev, connect@rummanhassan.dev. GitHub: 12 public repos, 798 contributions in the last year.</desc>
   <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/>
-    </pattern>
-    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) scale(520 300)">
-      <stop offset="0" stop-color="#A8FF2A" stop-opacity="0.14"/><stop offset="1" stop-color="#A8FF2A" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 532) scale(480 260)">
-      <stop offset="0" stop-color="#5EF2C2" stop-opacity="0.12"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A8FF2A"/><stop offset="1" stop-color="#5EF2C2"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151A"/><stop offset="1" stop-color="#0C0E11"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#F7F8FA" opacity="0.045"/></pattern>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A8FF2A" stop-opacity="0"/><stop offset="0.25" stop-color="#A8FF2A" stop-opacity="0.55"/><stop offset="0.6" stop-color="#5EF2C2" stop-opacity="0.25"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A8FF2A"/><stop offset="1" stop-color="#5EF2C2"/></linearGradient>
+    <radialGradient id="glow0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 552) scale(460 300)"><stop offset="0" stop-color="#A8FF2A" stop-opacity="0.07"/><stop offset="1" stop-color="#A8FF2A" stop-opacity="0"/></radialGradient><radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 30) scale(560 300)"><stop offset="0" stop-color="#5EF2C2" stop-opacity="0.06"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/></radialGradient>
     <clipPath id="frame"><rect width="1200" height="552" rx="16"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="552" fill="#0E0F12"/>
+    <rect width="1200" height="552" fill="url(#bg)"/>
     <rect width="1200" height="552" fill="url(#dots)"/>
-    <rect width="1200" height="552" fill="url(#glowA)"/>
-    <rect width="1200" height="552" fill="url(#glowB)"/>
+    <rect width="1200" height="552" fill="url(#glow0)"/><rect width="1200" height="552" fill="url(#glow1)"/>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="551" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.08"/>
+  <rect x="0.5" y="0.5" width="1199" height="551" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.1"/>
+  <rect x="24" y="0" width="1152" height="1.2" fill="url(#edge)"/>
   <g font-family="'JetBrains Mono', SFMono-Regular, Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#8FA39A">
     <text x="48" y="58" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                      </text>
     <text x="48" y="70" textLength="440" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                                                      </text>

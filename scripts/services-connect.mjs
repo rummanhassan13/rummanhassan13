@@ -2,6 +2,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { frame, header } from "./frame.mjs";
 const OUT = process.argv[2] || join(dirname(fileURLToPath(import.meta.url)), "..", "Assets", "live");
 mkdirSync(OUT, { recursive: true });
 
@@ -18,15 +19,6 @@ const SERVICES = [
   { name: "Custom dashboards", h: 106, win: A, note: ["Reports, ledgers and admin tools", "your team can run every day."] },
   { name: "E-commerce systems", h: 74, win: M, note: ["Shopify stores and store management,", "with AI-assisted listings."] },
 ];
-
-const frame = (W, H, uid) => `<defs>
-<pattern id="dots${uid}" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#F7F8FA" opacity="0.06"/></pattern>
-<radialGradient id="gA${uid}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) scale(520 300)"><stop offset="0" stop-color="${A}" stop-opacity="0.12"/><stop offset="1" stop-color="${A}" stop-opacity="0"/></radialGradient>
-<radialGradient id="gB${uid}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(${W - 100} ${H}) scale(480 260)"><stop offset="0" stop-color="${M}" stop-opacity="0.1"/><stop offset="1" stop-color="${M}" stop-opacity="0"/></radialGradient>
-<clipPath id="fr${uid}"><rect width="${W}" height="${H}" rx="16"/></clipPath>
-</defs>
-<g clip-path="url(#fr${uid})"><rect width="${W}" height="${H}" fill="#0E0F12"/><rect width="${W}" height="${H}" fill="url(#dots${uid})"/><rect width="${W}" height="${H}" fill="url(#gA${uid})"/><rect width="${W}" height="${H}" fill="url(#gB${uid})"/></g>
-<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15.5" fill="none" stroke="#F7F8FA" stroke-opacity="0.08"/>`;
 
 const C = 0.866, S = 0.5;
 function building(nx, ny, a, b, h, col) {
@@ -48,11 +40,9 @@ function building(nx, ny, a, b, h, col) {
 }
 
 function services() {
-  const W = 1200, H = 540, base = 370, gap = 280, x0 = 190;
-  let o = frame(W, H, "s");
-  o += `<text x="48" y="58" font-family="${MONO}" font-size="22" font-weight="700" fill="#F7F8FA"><tspan fill="${A}">~/</tspan>services</text>`;
-  o += `<rect x="48" y="70" width="110" height="2" rx="1" fill="${A}"/><rect x="48" y="71" width="${W - 96}" height="1" fill="#F7F8FA" opacity="0.08"/>`;
-  o += `<text x="${W - 48}" y="58" text-anchor="end" font-family="${MONO}" font-size="12" fill="#6B7380">// what I build</text>`;
+  const W = 1200, H = 520, base = 370, gap = 280, x0 = 190;
+  let o = frame(W, H, [{ x: W / 2, y: H - 60, rx: 640, ry: 240, c: M, o: 0.08 }, { x: 160, y: 30, rx: 420, ry: 220, c: A, o: 0.07 }]);
+  o += header(W, "services", "// taller = where I go deepest", MONO);
   o += `<text x="48" y="104" font-family="${MONO}" font-size="14"><tspan fill="${A}">$</tspan><tspan fill="#9AA3AF"> ls ./services</tspan><tspan fill="#4B5260">  # four things, one standard: small, reliable, documented</tspan></text>`;
   // ground plate
   o += `<polygon points="60,${base + 30} ${W / 2},${base - 70} ${W - 60},${base + 30} ${W / 2},${base + 130}" fill="#13161B" stroke="#F7F8FA" stroke-opacity="0.08"/>`;
@@ -63,16 +53,14 @@ function services() {
     o += `<text x="${nx}" y="${ny + 48}" text-anchor="middle" font-family="${SANS}" font-size="16" font-weight="700" fill="#F7F8FA">${esc(s.name)}</text>`;
     s.note.forEach((l, j) => (o += `<text x="${nx}" y="${ny + 70 + j * 18}" text-anchor="middle" font-family="${MONO}" font-size="11.5" fill="#8A93A0">${esc(l)}</text>`));
   });
-  o += `<g font-family="${MONO}" font-size="11" fill="#6B7380"><text x="48" y="${H - 24}">quiet</text>${[0.12, 0.3, 0.55, 0.8, 1].map((q, i) => `<rect x="${86 + i * 16}" y="${H - 34}" width="10" height="10" rx="2" fill="${A}" opacity="${q}"/>`).join("")}<text x="${86 + 5 * 16 + 6}" y="${H - 24}">taller = where I go deepest</text></g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="st sd"><title id="st">Services</title><desc id="sd">Four services shown as an isometric skyline: AI agents, SaaS products, custom dashboards and e-commerce systems.</desc>${o}</svg>\n`;
 }
 
 function connect() {
   const W = 1200, H = 250;
   const rows = [["website", "rummanhassan.dev"], ["email", "connect@rummanhassan.dev"], ["linkedin", "in/rummanhassan13"], ["book", "cal.com/rummanbuilds/connect"]];
-  let o = frame(W, H, "c");
-  o += `<text x="48" y="58" font-family="${MONO}" font-size="22" font-weight="700" fill="#F7F8FA"><tspan fill="${A}">~/</tspan>connect</text>`;
-  o += `<rect x="48" y="70" width="110" height="2" rx="1" fill="${A}"/><rect x="48" y="71" width="${W - 96}" height="1" fill="#F7F8FA" opacity="0.08"/>`;
+  let o = frame(W, H, [{ x: W - 190, y: H / 2, rx: 440, ry: 220, c: A, o: 0.13 }]);
+  o += header(W, "connect", "// say hello", MONO);
   o += `<text x="48" y="108" font-family="${MONO}" font-size="14"><tspan fill="${A}">$</tspan><tspan fill="#F7F8FA"> ./connect</tspan><tspan fill="#4B5260">  --status "open to remote roles"</tspan></text>`;
   rows.forEach(([k, v], i) => {
     const y = 144 + i * 24;

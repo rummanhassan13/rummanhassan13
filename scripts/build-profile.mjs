@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { frame, header } from "./frame.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "Assets", "live");
@@ -104,31 +105,6 @@ const THEMES = {
 // Terminal panel stays dark in both themes, so grid colours are shared.
 const GRID = { empty: "#1C2128", levels: ["#1C2128", "#28401F", "#3F6E22", "#6DB526", "#A8FF2A"], snake: "#5EF2C2" };
 
-function frame(t, w, h) {
-  return `
-  <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="${t.dot}" opacity="${t.dotOp}"/>
-    </pattern>
-    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) scale(520 300)">
-      <stop offset="0" stop-color="#A8FF2A" stop-opacity="${t.glowA}"/><stop offset="1" stop-color="#A8FF2A" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(${w - 120} ${h - 20}) scale(480 260)">
-      <stop offset="0" stop-color="#5EF2C2" stop-opacity="${t.glowB}"/><stop offset="1" stop-color="#5EF2C2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="${t.accentA}"/><stop offset="1" stop-color="${t.accentB}"/>
-    </linearGradient>
-    <clipPath id="frame"><rect width="${w}" height="${h}" rx="16"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="${w}" height="${h}" fill="${t.bg}"/>
-    <rect width="${w}" height="${h}" fill="url(#dots)"/>
-    <rect width="${w}" height="${h}" fill="url(#glowA)"/>
-    <rect width="${w}" height="${h}" fill="url(#glowB)"/>
-  </g>
-  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="15.5" fill="none" stroke="${t.border}" stroke-opacity="${t.borderOp}"/>`;
-}
 
 // ---------------------------------------------------------------- snake
 
@@ -215,7 +191,7 @@ function banner(t, data) {
   const TAGS = [["typescript", 20, 0], ["react", 132, 0], ["postgres", 224, 0], ["vite", 340, 0], ["supabase", 20, 1], ["openai", 132, 1], ["claude-api", 224, 1], ["n8n", 340, 1]];
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
   <title id="t">Rumman Hassan</title>
-  <desc id="d">Product and systems developer in Pakistan. Building AI agents, SaaS and AI-powered digital systems. Open to remote roles. Book a 15-minute call at cal.com/rummanbuilds/connect.</desc>${frame(t, W, H)}
+  <desc id="d">Product and systems developer in Pakistan. Building AI agents, SaaS and AI-powered digital systems. Open to remote roles. Book a 15-minute call at cal.com/rummanbuilds/connect.</desc>${frame(W, H, [{ x: 120, y: 40, rx: 560, ry: 320, c: "#A8FF2A", o: 0.16 }, { x: W - 120, y: H - 20, rx: 480, ry: 260, c: "#5EF2C2", o: 0.1 }])}
 
   <g font-family="${SANS}">
     <text x="64" y="82" font-family="${MONO}" font-size="13" letter-spacing="2" fill="${t.eyebrow}">PRODUCT &amp; SYSTEMS DEVELOPER · PAKISTAN</text>
@@ -257,10 +233,8 @@ function activity(t, data) {
   const y = 118 + grid.height + 40;
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="at ad">
   <title id="at">GitHub activity</title>
-  <desc id="ad">A snake eats the last year of GitHub contributions: ${fmt(data.total)} contributions.</desc>${frame(t, W, H)}
-  <text x="48" y="58" font-family="${MONO}" font-size="22" font-weight="700" fill="${t.head}"><tspan fill="${t.eyebrow}">~/</tspan>activity</text>
-  <rect x="48" y="70" width="110" height="2" rx="1" fill="${t.eyebrow}"/><rect x="48" y="71" width="${W - 96}" height="1" fill="${t.head}" opacity="0.08"/>
-  <text x="${W - 48}" y="58" text-anchor="end" font-family="${MONO}" font-size="12" fill="${t.tag}">// last 12 months</text>
+  <desc id="ad">A snake eats the last year of GitHub contributions: ${fmt(data.total)} contributions.</desc>${frame(W, H, [{ x: W * 0.72, y: H / 2, rx: 600, ry: 240, c: "#A8FF2A", o: 0.06 }])}
+  ${header(W, "activity", "// last 12 months", MONO)}
   <text x="48" y="100" font-family="${MONO}" font-size="14"><tspan fill="${t.eyebrow}">$</tspan><tspan fill="#9AA3AF"> snake --eat ./contributions</tspan></text>
   <g font-family="${MONO}" font-size="14">${grid.svg}</g>
   <text x="48" y="${r1(y)}" font-family="${MONO}" font-size="14" fill="#9AA3AF"><tspan fill="${t.num}">${fmt(data.total)}</tspan> contributions · <tspan fill="${t.num}">${fmt(data.commits)}</tspan> commits · updated <tspan fill="${t.num}">${esc(data.updated)}</tspan></text>
@@ -370,7 +344,7 @@ function about(t, data) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="at ad">
   <title id="at">About Rumman Hassan</title>
-  <desc id="ad">Product and systems developer in Pakistan building AI agents, SaaS and AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Contact: rummanhassan.dev, connect@rummanhassan.dev. GitHub: ${data.repos} public repos, ${fmt(data.total)} contributions in the last year.</desc>${frame(t, W, H)}
+  <desc id="ad">Product and systems developer in Pakistan building AI agents, SaaS and AI-powered systems. Stack: TypeScript, React, Supabase, Postgres, Claude and OpenAI APIs, n8n, Shopify. Contact: rummanhassan.dev, connect@rummanhassan.dev. GitHub: ${data.repos} public repos, ${fmt(data.total)} contributions in the last year.</desc>${frame(W, H, [{ x: 240, y: H, rx: 460, ry: 300, c: "#A8FF2A", o: 0.07 }, { x: W - 160, y: 30, rx: 560, ry: 300, c: "#5EF2C2", o: 0.06 }])}
   <g font-family="${MONO}" font-size="10.5" fill="${t.art}">
     ${artSvg}
   </g>
